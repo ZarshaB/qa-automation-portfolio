@@ -1,3 +1,5 @@
+![Cypress Tests](https://github.com/ZarshaB/qa-automation-portfolio/actions/workflows/cypress.yml/badge.svg)
+
 # Hi, I'm Zarsha Batool 👋
 
 ### Senior SQA Engineer · 6 Years of Experience · 
