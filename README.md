@@ -1,10 +1,9 @@
 ![Cypress Tests](https://github.com/ZarshaB/qa-automation-portfolio/actions/workflows/cypress.yml/badge.svg)
 
 # Hi, I'm Zarsha Batool 👋
-
 ### Senior SQA Engineer · 6 Years of Experience · 
 
-I'm a passionate Quality Assurance Engineer with 6 years of hands-on experience ensuring software quality across diverse domains including **travel, e-commerce, telecommunications, and healthcare**. I specialise in manual testing, API testing, and accessibility testing — and I'm currently levelling up my skills in test automation and CI/CD pipelines.
+I'm a passionate Quality Assurance Engineer with 6 years of hands-on experience ensuring software quality across diverse domains including **travel, e-commerce, telecommunications, and healthcare**. I specialise in manual testing, API testing, and accessibility testing — and I'm actively building out my test automation and CI/CD skills, as shown in the project below.
 
 ---
 
@@ -16,7 +15,7 @@ I'm a passionate Quality Assurance Engineer with 6 years of hands-on experience 
 ![Accessibility Testing](https://img.shields.io/badge/Accessibility-WCAG%202.1-185FA5?style=flat-square)
 ![Regression Testing](https://img.shields.io/badge/Regression%20Testing-Expert-0F6E56?style=flat-square)
 
-### Automation (Learning & Building)
+### Automation
 ![Selenium](https://img.shields.io/badge/Selenium-Python-43B02A?style=flat-square&logo=selenium&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-JavaScript-17202C?style=flat-square&logo=cypress&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-Framework-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
@@ -34,30 +33,30 @@ I'm a passionate Quality Assurance Engineer with 6 years of hands-on experience 
 
 ## 📂 Featured Projects
 
-### 🔹 [qa-automation-portfolio](https://github.com/YOUR-USERNAME/qa-automation-portfolio)
-> End-to-end automated test suite built with Selenium (Python) and Cypress (JavaScript), using Page Object Model pattern. Integrated with GitHub Actions CI/CD pipeline for automated test runs on every push.
+### 🔹 [qa-automation-portfolio](https://github.com/ZarshaB/qa-automation-portfolio)
+> End-to-end automated test suite built with Selenium (Python) and Cypress (JavaScript), using the Page Object Model pattern. Integrated with a GitHub Actions CI/CD pipeline that runs the full test suite automatically on every push — see the passing build badge above.
 
 **Tech:** Python · Selenium · Cypress · pytest · GitHub Actions · Page Object Model
 
 ---
 
-## 📈 Currently Learning
+## ✅ Recently Built
+- 🌲 End-to-end Cypress test suite using **Page Object Model** architecture
+- ⚙️ **CI/CD pipeline** with GitHub Actions — tests run automatically on every commit
 
+## 📈 Currently Learning
 - 🔧 Building automation frameworks with **Selenium + pytest**
-- 🌲 Writing E2E tests with **Cypress**
-- ⚙️ Setting up **CI/CD pipelines** using GitHub Actions
 - 📋 **BDD** with Cucumber
+- 🗂️ Test management with TestRail / Zephyr
 
 ---
 
 ## 🏅 Certifications
-
 - ✅ ISTQB Certified Tester — Foundation Level (CTFL)
 
 ---
 
 ## 💼 Experience Highlights
-
 - 6+ years delivering QA across travel, e-commerce, telecom & healthcare domains
 - Worked with cross-functional Agile teams across multiple time zones
 - Experienced in bug lifecycle management, test planning, and release sign-off
@@ -66,9 +65,5 @@ I'm a passionate Quality Assurance Engineer with 6 years of hands-on experience 
 ---
 
 ## 📫 Get in Touch
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/zarsha-batool-08834382)
 [![Email](https://img.shields.io/badge/Email-zarshabatool5%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:zarshabatool5@gmail.com)
-
----
-
