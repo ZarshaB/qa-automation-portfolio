@@ -1,13 +1,24 @@
-describe('template spec', () => {
+import LoginPage from '../pages/LoginPage';
+import InventoryPage from '../pages/InventoryPage';
+
+describe('SauceDemo shopping flow', () => {
   beforeEach(() => {
-    cy.visit('https://www.kayak.com');
-    cy.get('[data-test-destination]').click().type('SFO');
-    cy.get('#flight-destination-smarty-input-list li div:nth-child(2)').click();
-  })
-  it('submits search', () => {
-    cy.get('[class$="-submit"] [class*="animation-search"]').click();
-  })
-  it('checks tracker label text', () => {
-    cy.get('[class$="trackerWithCheckLabel"]').should('contain', 'Track prices');
-  })
-})
+    LoginPage.visit();
+    LoginPage.login('standard_user', 'secret_sauce');
+  });
+
+  it('logs in and shows the products page', () => {
+    InventoryPage.pageTitle().should('contain', 'Products');
+    InventoryPage.productItems().should('have.length.greaterThan', 0);
+  });
+
+  it('adds a product to the cart', () => {
+    InventoryPage.addToCartButton('Sauce Labs Backpack').click();
+    InventoryPage.cartBadge().should('contain', '1');
+  });
+
+  it('sorts products by price', () => {
+    InventoryPage.sortDropdown().select('lohi');
+    InventoryPage.productItems().first().should('be.visible');
+  });
+});
